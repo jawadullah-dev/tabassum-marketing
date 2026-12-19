@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --navy: #0b1f4b;
+  --brand-blue: #2e3192;
+  --gold: #c8a24a;
+  --surface-muted: #f5f7fa;
+  --text-muted: #5b6475;
+  --border-color: #e3e8ef;
+  --whatsapp: #25d366;
+  --whatsapp-hover: #1fb858;
+  --whatsapp-fg: #062815;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--navy);
+  --color-brand-blue: var(--brand-blue);
+  --color-gold: var(--gold);
+  --color-surface-muted: var(--surface-muted);
+  --color-text-muted: var(--text-muted);
+  --color-border: var(--border-color);
+  --color-whatsapp: var(--whatsapp);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-urdu: var(--font-noto-urdu), serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-urdu {
+  font-family: var(--font-noto-urdu), serif;
+  line-height: 2.15;
+  padding-top: 0.15em;
+  padding-bottom: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
